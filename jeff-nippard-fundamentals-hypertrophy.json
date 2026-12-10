@@ -13,462 +13,480 @@
     "deload": null,
     "effort": "Follow the prescribed RPE for each exercise. RIR values in this JSON are calculated as 10 minus the prescribed RPE."
   },
-  "workouts": [
+  "workouts": [],
+  "phases": [
     {
-      "id": "week-1-4-day-1",
-      "name": "Day 1 - Strength Base (Weeks 1-4)",
-      "exercises": [
+      "id": "week-1-4",
+      "name": "Weeks 1-4",
+      "startWeek": 1,
+      "endWeek": 4,
+      "workouts": [
         {
-          "id": "back-squat",
-          "name": "Back Squat",
-          "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
-          "sets": 3,
-          "reps": "6",
-          "restRangeSeconds": [180, 240],
-          "rpe": 7,
-          "repsInReserve": 3
+          "id": "week-1-4-day-1",
+          "name": "Day 1 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "back-squat",
+              "name": "Back Squat",
+              "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [180, 240],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "barbell-bench-press",
+              "name": "Barbell Bench Press",
+              "description": "Technique: Tuck elbows at a 45-degree angle, squeeze shoulder blades, and stay firm on the bench. Primary muscles: pectoralis major, triceps, and anterior deltoids.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [180, 240],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "lat-pulldown",
+              "name": "Lat Pulldown",
+              "description": "Technique: Pull elbows straight out to your sides and use a grip approximately 1.5 times shoulder width. Primary muscles: latissimus dorsi and biceps.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "romanian-deadlift",
+              "name": "Romanian Deadlift",
+              "description": "Technique: Maintain a neutral lower back, set hips back, and do not allow the spine to round. Primary muscles: hamstrings and gluteals.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [120, 180],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "assisted-dip",
+              "name": "Assisted Dip",
+              "description": "Technique: Tuck elbows at a 45-degree angle and lean the torso forward approximately 15 degrees. Primary muscles: pectorals and triceps.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [60, 120],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "standing-calf-raise",
+              "name": "Standing Calf Raise",
+              "description": "Technique: Press all the way up onto the toes, stretch the calves at the bottom, and do not bounce. Primary muscles: gastrocnemius and soleus.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-supinated-curl",
+              "name": "Dumbbell Supinated Curl",
+              "description": "Technique: Drive the pinky into the handle harder than the pointer finger. Primary muscles: biceps brachii and brachialis.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
         },
         {
-          "id": "barbell-bench-press",
-          "name": "Barbell Bench Press",
-          "description": "Technique: Tuck elbows at a 45-degree angle, squeeze shoulder blades, and stay firm on the bench. Primary muscles: pectoralis major, triceps, and anterior deltoids.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [180, 240],
-          "rpe": 7,
-          "repsInReserve": 3
+          "id": "week-1-4-day-2",
+          "name": "Day 2 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "name": "Deadlift",
+              "description": "Technique: Brace the lats, keep the chest tall and hips high, and pull the slack out of the bar before moving it off the ground. Primary muscles: hamstrings, gluteals, and back musculature.",
+              "sets": 3,
+              "reps": "5",
+              "restRangeSeconds": [180, 240],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "military-press",
+              "name": "Military Press",
+              "description": "Technique: Squeeze the glutes to keep the torso upright, clear the head out of the way, and press up and slightly back. Primary muscles: deltoids and triceps.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [180, 240],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "chest-supported-tbar-row",
+              "name": "Chest-Supported T-Bar Row",
+              "description": "Technique: Retract the scapulae during the concentric phase and protract the scapulae during the eccentric phase. Primary muscles: back musculature, including the trapezius and latissimus dorsi.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "leg-extension",
+              "name": "Leg Extension",
+              "description": "Technique: Focus on squeezing the quadriceps to make the weight move. Primary muscles: quadriceps.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "cable-flye",
+              "name": "Cable Flye",
+              "description": "Technique: Keep the scapulae retracted and pull the inner elbows together rather than the hands. Primary muscles: pectoralis major.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "crunch",
+              "name": "Crunch",
+              "description": "Technique: Focus on flexing the spine and do not pull the head with the arms. Primary muscles: rectus abdominis.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "dumbbell-skull-crusher",
+              "name": "Dumbbell Skull Crusher",
+              "description": "Technique: Keep elbows in line with the top of the head and do not allow the upper arm to move. Primary muscles: triceps brachii.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
         },
         {
-          "id": "lat-pulldown",
-          "name": "Lat Pulldown",
-          "description": "Technique: Pull elbows straight out to your sides and use a grip approximately 1.5 times shoulder width. Primary muscles: latissimus dorsi and biceps.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "romanian-deadlift",
-          "name": "Romanian Deadlift",
-          "description": "Technique: Maintain a neutral lower back, set hips back, and do not allow the spine to round. Primary muscles: hamstrings and gluteals.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [120, 180],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "assisted-dip",
-          "name": "Assisted Dip",
-          "description": "Technique: Tuck elbows at a 45-degree angle and lean the torso forward approximately 15 degrees. Primary muscles: pectorals and triceps.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [60, 120],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "standing-calf-raise",
-          "name": "Standing Calf Raise",
-          "description": "Technique: Press all the way up onto the toes, stretch the calves at the bottom, and do not bounce. Primary muscles: gastrocnemius and soleus.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "dumbbell-supinated-curl",
-          "name": "Dumbbell Supinated Curl",
-          "description": "Technique: Drive the pinky into the handle harder than the pointer finger. Primary muscles: biceps brachii and brachialis.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
+          "id": "week-1-4-day-3",
+          "name": "Day 3 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "dumbbell-walking-lunge",
+              "name": "Dumbbell Walking Lunge",
+              "description": "Technique: Perform 10 steps per leg, take medium strides, and allow the torso to lean forward. Primary muscles: quadriceps and gluteals.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-incline-press",
+              "name": "Dumbbell Incline Press",
+              "description": "Technique: Keep the scapulae retracted and depressed. Primary muscles: pectoralis major, anterior deltoids, and triceps.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [120, 180],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "reverse-grip-lat-pulldown",
+              "name": "Reverse Grip Lat Pulldown",
+              "description": "Technique: Pull elbows down against the sides and use a shoulder-width grip. Primary muscles: latissimus dorsi and biceps.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "barbell-hip-thrust",
+              "name": "Barbell Hip Thrust",
+              "description": "Technique: Tuck the chin and rib cage down, move only the hips, and use a pad. Primary muscles: gluteus maximus.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "seated-face-pull",
+              "name": "Seated Face Pull",
+              "description": "Technique: Pull the arms back and out. Primary muscles: posterior deltoids and trapezius.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-lateral-raise",
+              "name": "Dumbbell Lateral Raise",
+              "description": "Technique: Tilt the dumbbell so that the pinky comes up first. Primary muscles: lateral deltoids.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "lying-leg-curl",
+              "name": "Lying Leg Curl",
+              "description": "Technique: Focus on squeezing the hamstrings to make the weight move. Primary muscles: hamstrings.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
         }
       ]
     },
     {
-      "id": "week-1-4-day-2",
-      "name": "Day 2 - Strength Base (Weeks 1-4)",
-      "exercises": [
+      "id": "week-5-8",
+      "name": "Weeks 5-8",
+      "startWeek": 5,
+      "endWeek": 8,
+      "workouts": [
         {
-          "id": "deadlift",
-          "name": "Deadlift",
-          "description": "Technique: Brace the lats, keep the chest tall and hips high, and pull the slack out of the bar before moving it off the ground. Primary muscles: hamstrings, gluteals, and back musculature.",
-          "sets": 3,
-          "reps": "5",
-          "restRangeSeconds": [180, 240],
-          "rpe": 7,
-          "repsInReserve": 3
+          "id": "week-5-8-day-1",
+          "name": "Day 1 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "back-squat",
+              "name": "Back Squat",
+              "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [180, 240],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-seated-shoulder-press",
+              "name": "Dumbbell Seated Shoulder Press",
+              "description": "Technique: Bring the dumbbells all the way down to the shoulders and keep the torso upright. Primary muscles: deltoids and triceps.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [180, 240],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-arm-pulldown",
+              "name": "Single-Arm Pulldown",
+              "description": "Technique: Start with the non-dominant arm and match repetitions with the dominant arm. Primary muscles: latissimus dorsi and elbow flexors.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [120, 180],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "barbell-hip-thrust",
+              "name": "Barbell Hip Thrust",
+              "description": "Technique: Tuck the chin and rib cage down, move only the hips, and use a pad. Primary muscles: gluteus maximus.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [120, 180],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "pec-deck",
+              "name": "Pec Deck",
+              "description": "Technique: Keep the scapulae retracted and pull the inner elbows together rather than the hands. Primary muscles: pectoralis major.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [60, 120],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "reverse-pec-deck",
+              "name": "Reverse Pec Deck",
+              "description": "Technique: Protract the scapulae and sweep the weight out and back. Primary muscles: posterior deltoids and upper-back musculature.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [60, 120],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "cable-lateral-raise",
+              "name": "Cable Lateral Raise",
+              "description": "Technique: Lean away from the machine and keep the arms straight out to the side. Primary muscles: lateral deltoids.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 9,
+              "repsInReserve": 1
+            }
+          ]
         },
         {
-          "id": "military-press",
-          "name": "Military Press",
-          "description": "Technique: Squeeze the glutes to keep the torso upright, clear the head out of the way, and press up and slightly back. Primary muscles: deltoids and triceps.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [180, 240],
-          "rpe": 8,
-          "repsInReserve": 2
+          "id": "week-5-8-day-2",
+          "name": "Day 2 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "name": "Deadlift",
+              "description": "Technique: Brace the lats, keep the chest tall and hips high, and pull the slack out of the bar before moving it off the ground. Primary muscles: hamstrings, gluteals, and back musculature.",
+              "sets": 3,
+              "reps": "3",
+              "restRangeSeconds": [180, 240],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "close-grip-bench-press",
+              "name": "Close-Grip Bench Press",
+              "description": "Technique: Use a shoulder-width grip and tuck the elbows against the sides. Primary muscles: triceps and pectorals.",
+              "sets": 3,
+              "reps": "5",
+              "restRangeSeconds": [180, 240],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "dumbbell-row",
+              "name": "Dumbbell Row",
+              "description": "Technique: Brace onto a bench for support and pull the elbow against the sides. Primary muscles: latissimus dorsi, trapezius, and elbow flexors.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-walking-lunge",
+              "name": "Dumbbell Walking Lunge",
+              "description": "Technique: Perform 12 steps per leg, take medium strides, and allow the torso to lean forward. Primary muscles: quadriceps and gluteals.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "assisted-dip",
+              "name": "Assisted Dip",
+              "description": "Technique: Tuck elbows at a 45-degree angle and lean the torso forward approximately 15 degrees. Primary muscles: pectorals and triceps.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "bicycle-crunch",
+              "name": "Bicycle Crunch",
+              "description": "Technique: Focus on flexing and rotating the spine. Bring the left elbow to the right knee and the right elbow to the left knee. Primary muscles: rectus abdominis and abdominal obliques.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "single-arm-cable-curl",
+              "name": "Single-Arm Cable Curl",
+              "description": "Technique: Face away from the cable being used and keep the arm behind the torso. Primary muscles: biceps brachii.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
         },
         {
-          "id": "chest-supported-tbar-row",
-          "name": "Chest-Supported T-Bar Row",
-          "description": "Technique: Retract the scapulae during the concentric phase and protract the scapulae during the eccentric phase. Primary muscles: back musculature, including the trapezius and latissimus dorsi.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "leg-extension",
-          "name": "Leg Extension",
-          "description": "Technique: Focus on squeezing the quadriceps to make the weight move. Primary muscles: quadriceps.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "cable-flye",
-          "name": "Cable Flye",
-          "description": "Technique: Keep the scapulae retracted and pull the inner elbows together rather than the hands. Primary muscles: pectoralis major.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "crunch",
-          "name": "Crunch",
-          "description": "Technique: Focus on flexing the spine and do not pull the head with the arms. Primary muscles: rectus abdominis.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "dumbbell-skull-crusher",
-          "name": "Dumbbell Skull Crusher",
-          "description": "Technique: Keep elbows in line with the top of the head and do not allow the upper arm to move. Primary muscles: triceps brachii.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        }
-      ]
-    },
-    {
-      "id": "week-1-4-day-3",
-      "name": "Day 3 - Strength Base (Weeks 1-4)",
-      "exercises": [
-        {
-          "id": "dumbbell-walking-lunge",
-          "name": "Dumbbell Walking Lunge",
-          "description": "Technique: Perform 10 steps per leg, take medium strides, and allow the torso to lean forward. Primary muscles: quadriceps and gluteals.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "dumbbell-incline-press",
-          "name": "Dumbbell Incline Press",
-          "description": "Technique: Keep the scapulae retracted and depressed. Primary muscles: pectoralis major, anterior deltoids, and triceps.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [120, 180],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "reverse-grip-lat-pulldown",
-          "name": "Reverse Grip Lat Pulldown",
-          "description": "Technique: Pull elbows down against the sides and use a shoulder-width grip. Primary muscles: latissimus dorsi and biceps.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "barbell-hip-thrust",
-          "name": "Barbell Hip Thrust",
-          "description": "Technique: Tuck the chin and rib cage down, move only the hips, and use a pad. Primary muscles: gluteus maximus.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "seated-face-pull",
-          "name": "Seated Face Pull",
-          "description": "Technique: Pull the arms back and out. Primary muscles: posterior deltoids and trapezius.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "dumbbell-lateral-raise",
-          "name": "Dumbbell Lateral Raise",
-          "description": "Technique: Tilt the dumbbell so that the pinky comes up first. Primary muscles: lateral deltoids.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "lying-leg-curl",
-          "name": "Lying Leg Curl",
-          "description": "Technique: Focus on squeezing the hamstrings to make the weight move. Primary muscles: hamstrings.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        }
-      ]
-    },
-    {
-      "id": "week-5-8-day-1",
-      "name": "Day 1 - Modified Strength Base (Weeks 5-8)",
-      "exercises": [
-        {
-          "id": "back-squat",
-          "name": "Back Squat",
-          "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [180, 240],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "dumbbell-seated-shoulder-press",
-          "name": "Dumbbell Seated Shoulder Press",
-          "description": "Technique: Bring the dumbbells all the way down to the shoulders and keep the torso upright. Primary muscles: deltoids and triceps.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [180, 240],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "single-arm-pulldown",
-          "name": "Single-Arm Pulldown",
-          "description": "Technique: Start with the non-dominant arm and match repetitions with the dominant arm. Primary muscles: latissimus dorsi and elbow flexors.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [120, 180],
-          "rpe": 9,
-          "repsInReserve": 1
-        },
-        {
-          "id": "barbell-hip-thrust",
-          "name": "Barbell Hip Thrust",
-          "description": "Technique: Tuck the chin and rib cage down, move only the hips, and use a pad. Primary muscles: gluteus maximus.",
-          "sets": 3,
-          "reps": "8",
-          "restRangeSeconds": [120, 180],
-          "rpe": 9,
-          "repsInReserve": 1
-        },
-        {
-          "id": "pec-deck",
-          "name": "Pec Deck",
-          "description": "Technique: Keep the scapulae retracted and pull the inner elbows together rather than the hands. Primary muscles: pectoralis major.",
-          "sets": 3,
-          "reps": "15",
-          "restRangeSeconds": [60, 120],
-          "rpe": 9,
-          "repsInReserve": 1
-        },
-        {
-          "id": "reverse-pec-deck",
-          "name": "Reverse Pec Deck",
-          "description": "Technique: Protract the scapulae and sweep the weight out and back. Primary muscles: posterior deltoids and upper-back musculature.",
-          "sets": 3,
-          "reps": "15",
-          "restRangeSeconds": [60, 120],
-          "rpe": 9,
-          "repsInReserve": 1
-        },
-        {
-          "id": "cable-lateral-raise",
-          "name": "Cable Lateral Raise",
-          "description": "Technique: Lean away from the machine and keep the arms straight out to the side. Primary muscles: lateral deltoids.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 9,
-          "repsInReserve": 1
-        }
-      ]
-    },
-    {
-      "id": "week-5-8-day-2",
-      "name": "Day 2 - Modified Strength Base (Weeks 5-8)",
-      "exercises": [
-        {
-          "id": "deadlift",
-          "name": "Deadlift",
-          "description": "Technique: Brace the lats, keep the chest tall and hips high, and pull the slack out of the bar before moving it off the ground. Primary muscles: hamstrings, gluteals, and back musculature.",
-          "sets": 3,
-          "reps": "3",
-          "restRangeSeconds": [180, 240],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "close-grip-bench-press",
-          "name": "Close-Grip Bench Press",
-          "description": "Technique: Use a shoulder-width grip and tuck the elbows against the sides. Primary muscles: triceps and pectorals.",
-          "sets": 3,
-          "reps": "5",
-          "restRangeSeconds": [180, 240],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "dumbbell-row",
-          "name": "Dumbbell Row",
-          "description": "Technique: Brace onto a bench for support and pull the elbow against the sides. Primary muscles: latissimus dorsi, trapezius, and elbow flexors.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "dumbbell-walking-lunge",
-          "name": "Dumbbell Walking Lunge",
-          "description": "Technique: Perform 12 steps per leg, take medium strides, and allow the torso to lean forward. Primary muscles: quadriceps and gluteals.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "assisted-dip",
-          "name": "Assisted Dip",
-          "description": "Technique: Tuck elbows at a 45-degree angle and lean the torso forward approximately 15 degrees. Primary muscles: pectorals and triceps.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "bicycle-crunch",
-          "name": "Bicycle Crunch",
-          "description": "Technique: Focus on flexing and rotating the spine. Bring the left elbow to the right knee and the right elbow to the left knee. Primary muscles: rectus abdominis and abdominal obliques.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 7,
-          "repsInReserve": 3
-        },
-        {
-          "id": "single-arm-cable-curl",
-          "name": "Single-Arm Cable Curl",
-          "description": "Technique: Face away from the cable being used and keep the arm behind the torso. Primary muscles: biceps brachii.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        }
-      ]
-    },
-    {
-      "id": "week-5-8-day-3",
-      "name": "Day 3 - Modified Strength Base (Weeks 5-8)",
-      "exercises": [
-        {
-          "id": "back-squat",
-          "name": "Back Squat",
-          "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
-          "sets": 3,
-          "reps": "5",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "barbell-bench-press",
-          "name": "Barbell Bench Press",
-          "description": "Technique: Tuck elbows at a 45-degree angle, squeeze shoulder blades, and stay firm on the bench. Primary muscles: pectoralis major, triceps, and anterior deltoids.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "neutral-grip-pulldown",
-          "name": "Neutral-Grip Pulldown",
-          "description": "Technique: Keep palms facing each other and pull elbows against the sides. Primary muscles: latissimus dorsi and elbow flexors.",
-          "sets": 3,
-          "reps": "15",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "lying-leg-curl",
-          "name": "Lying Leg Curl",
-          "description": "Technique: Focus on squeezing the hamstrings to make the weight move. Primary muscles: hamstrings.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [120, 180],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "seated-face-pull",
-          "name": "Seated Face Pull",
-          "description": "Technique: Pull the arms back and out. Primary muscles: posterior deltoids and trapezius.",
-          "sets": 3,
-          "reps": "15",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "single-arm-rope-tricep-extension",
-          "name": "Single-Arm Rope Tricep Extension",
-          "description": "Technique: Pull the arm behind the torso without moving the upper arm. Primary muscles: triceps brachii.",
-          "sets": 3,
-          "reps": "12",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
-        },
-        {
-          "id": "standing-calf-raise",
-          "name": "Standing Calf Raise",
-          "description": "Technique: Press all the way up onto the toes, stretch the calves at the bottom, and do not bounce. Primary muscles: gastrocnemius and soleus.",
-          "sets": 3,
-          "reps": "10",
-          "restRangeSeconds": [60, 120],
-          "rpe": 8,
-          "repsInReserve": 2
+          "id": "week-5-8-day-3",
+          "name": "Day 3 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "back-squat",
+              "name": "Back Squat",
+              "description": "Technique: Sit back and down, use approximately 15-degree toe flare, and drive the knees outward laterally. Primary muscles: quadriceps and gluteals.",
+              "sets": 3,
+              "reps": "5",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "barbell-bench-press",
+              "name": "Barbell Bench Press",
+              "description": "Technique: Tuck elbows at a 45-degree angle, squeeze shoulder blades, and stay firm on the bench. Primary muscles: pectoralis major, triceps, and anterior deltoids.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "neutral-grip-pulldown",
+              "name": "Neutral-Grip Pulldown",
+              "description": "Technique: Keep palms facing each other and pull elbows against the sides. Primary muscles: latissimus dorsi and elbow flexors.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "lying-leg-curl",
+              "name": "Lying Leg Curl",
+              "description": "Technique: Focus on squeezing the hamstrings to make the weight move. Primary muscles: hamstrings.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [120, 180],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "seated-face-pull",
+              "name": "Seated Face Pull",
+              "description": "Technique: Pull the arms back and out. Primary muscles: posterior deltoids and trapezius.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-arm-rope-tricep-extension",
+              "name": "Single-Arm Rope Tricep Extension",
+              "description": "Technique: Pull the arm behind the torso without moving the upper arm. Primary muscles: triceps brachii.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "standing-calf-raise",
+              "name": "Standing Calf Raise",
+              "description": "Technique: Press all the way up onto the toes, stretch the calves at the bottom, and do not bounce. Primary muscles: gastrocnemius and soleus.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [60, 120],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
         }
       ]
     }
+    
   ]
 }

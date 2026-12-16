@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "id": "jeff-nippard-fundamentals-lower-upper",
+  "name": "Fundamentals Hypertrophy - Lower/Upper",
+  "description": "An 8-week, 4-day-per-week lower/upper hypertrophy program. Weeks 1-4 use a strength base, while weeks 5-8 use a modified strength base. Exercise prescriptions, RPE targets, rest intervals, and technique cues are transcribed from the provided routine PDF.",
+  "focus": "hypertrophy",
+  "daysPerWeek": 4,
+  "progression": {
+    "type": "phase_based",
+    "instructions": "Follow the four workouts for weeks 1-4. Transition to the modified strength base workouts for weeks 5-8. Follow the prescribed sets, repetitions, RPE targets, and rest intervals. The PDF identifies these as two distinct four-week training phases.",
+    "strengthNote": "The first four weeks establish a strength base. The second four weeks use a modified strength base with different exercise selections and loading prescriptions.",
+    "durationWeeks": 8,
+    "deload": null,
+    "effort": "Follow the prescribed RPE for each exercise. RIR values in this JSON are calculated as 10 minus the prescribed RPE."
+  },
+  "workouts": [],
+  "phases": [
+    {
+      "id": "week-1-4",
+      "name": "Weeks 1-4",
+      "startWeek": 1,
+      "endWeek": 4,
+      "workouts": [
+        {
+          "id": "week-1-4-day-1",
+          "name": "Day 1 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "back-squat",
+              "name": "Back Squat",
+              "description": "Technique: Sit back and down, use a 15-degree toe flare, and drive your knees out laterally.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "romanian-deadlift",
+              "name": "Romanian Deadlift",
+              "description": "Technique: Maintain a neutral lower back, set your hips back, and don't allow your spine to round.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "barbell-hip-thrust",
+              "name": "Barbell Hip Thrust",
+              "description": "Technique: Tuck your chin and rib cage down, move only your hips, and use a pad.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "leg-extension",
+              "name": "Leg Extension",
+              "description": "Technique: Focus on squeezing your quads to make the weight move.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "lying-leg-curl",
+              "name": "Lying Leg Curl",
+              "description": "Technique: Focus on squeezing your hamstrings to make the weight move.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "machine-seated-hip-abduction",
+              "name": "Machine Seated Hip Abduction",
+              "description": "Technique: Keep your butt in the seat and focus on squeezing your glutes to make the weight move.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "crunch",
+              "name": "Crunch",
+              "description": "Technique: Focus on flexing your spine; don't yank your head with your arms.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            }
+          ]
+        },
+        {
+          "id": "week-1-4-day-2",
+          "name": "Day 2 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "barbell-bench-press",
+              "name": "Barbell Bench Press",
+              "description": "Technique: Tuck your elbows at a 45-degree angle, squeeze your shoulder blades, and stay firm on the bench.",
+              "sets": 3,
+              "reps": "5",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "lat-pulldown",
+              "name": "Lat Pulldown",
+              "description": "Technique: Pull your elbows straight out to your sides and use a 1.5-times-shoulder-width grip.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "military-press",
+              "name": "Military Press",
+              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, and press up and slightly back.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "chest-supported-t-bar-row",
+              "name": "Chest-Supported T-Bar Row",
+              "description": "Technique: Retract your scapulae during the concentric and protract them during the eccentric.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "cable-flye",
+              "name": "Cable Flye",
+              "description": "Technique: Keep your scapulae retracted and pull your inner elbows together, not your hands.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-supinated-curl",
+              "name": "Dumbbell Supinated Curl",
+              "description": "Technique: Drive your pinky into the handle harder than your pointer finger.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-arm-rope-tricep-extension",
+              "name": "Single-Arm Rope Tricep Extension",
+              "description": "Technique: Pull your arm behind your torso; don't move your upper arm.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
+        },
+        {
+          "id": "week-1-4-day-3",
+          "name": "Day 3 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "name": "Deadlift",
+              "description": "Technique: Brace your lats, keep your chest tall and hips high, and pull the slack out of the bar before moving it off the ground.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "dumbbell-walking-lunge",
+              "name": "Dumbbell Walking Lunge",
+              "description": "Technique: Take 10 steps per leg, use medium strides, and let your torso lean forward.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-leg-leg-extension",
+              "name": "Single-Leg Leg Extension",
+              "description": "Technique: Focus on squeezing your quads to make the weight move.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-leg-lying-leg-curl",
+              "name": "Single-Leg Lying Leg Curl",
+              "description": "Technique: Focus on squeezing your hamstrings to make the weight move.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "machine-seated-hip-abduction",
+              "name": "Machine Seated Hip Abduction",
+              "description": "Technique: Keep your butt in the seat and focus on squeezing your glutes to make the weight move.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "standing-calf-raise",
+              "name": "Standing Calf Raise",
+              "description": "Technique: Press all the way up to your toes, stretch your calves at the bottom, and don't bounce.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "plank",
+              "name": "Plank",
+              "description": "Technique: Squeeze your glutes and keep your hips low.",
+              "sets": 3,
+              "reps": "20 sec",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
+        },
+        {
+          "id": "week-1-4-day-4",
+          "name": "Day 4 - Strength Base (Weeks 1-4)",
+          "exercises": [
+            {
+              "id": "dumbbell-incline-press",
+              "name": "Dumbbell Incline Press",
+              "description": "Technique: Keep your scapulae retracted and depressed.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "reverse-grip-lat-pulldown",
+              "name": "Reverse-Grip Lat Pulldown",
+              "description": "Technique: Pull your elbows down against your sides and use a shoulder-width grip.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "assisted-dip",
+              "name": "Assisted Dip",
+              "description": "Technique: Tuck your elbows at a 45-degree angle and lean your torso forward 15 degrees.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "barbell-bent-over-row",
+              "name": "Barbell Bent-Over Row",
+              "description": "Technique: Lean your torso over at a 45-degree angle, keep your lower back neutral, and use a double overhand grip.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "dumbbell-lateral-raise",
+              "name": "Dumbbell Lateral Raise",
+              "description": "Technique: Tilt the dumbbell so that your pinky comes up first.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "seated-face-pull",
+              "name": "Seated Face Pull",
+              "description": "Technique: Pull your arms back and out.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "hammer-curl",
+              "name": "Hammer Curl",
+              "description": "Technique: Use a neutral grip and prevent your upper arm from moving.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week-5-8",
+      "name": "Weeks 5-8",
+      "startWeek": 5,
+      "endWeek": 8,
+      "workouts": [
+        {
+          "id": "week-5-8-day-1",
+          "name": "Day 1 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "name": "Deadlift",
+              "description": "Technique: Brace your lats, keep your chest tall and hips high, and pull the slack out of the bar before moving it off the ground.",
+              "sets": 3,
+              "reps": "5",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "goblet-squat",
+              "name": "Goblet Squat",
+              "description": "Technique: Hold a dumbbell directly underneath your chin, sit back and down, and push your knees out laterally.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-single-leg-hip-thrust",
+              "name": "Dumbbell Single-Leg Hip Thrust",
+              "description": "Technique: Place the dumbbell on your working thigh, tuck your chin and rib cage, and move only your hips.",
+              "sets": 3,
+              "reps": "10",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "leg-press",
+              "name": "Leg Press",
+              "description": "Technique: Use medium foot placement on the platform; don't allow your lower back to round.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "lying-leg-curl",
+              "name": "Lying Leg Curl",
+              "description": "Technique: Focus on squeezing your hamstrings to make the weight move.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "standing-calf-raise",
+              "name": "Standing Calf Raise",
+              "description": "Technique: Press all the way up to your toes, stretch your calves at the bottom, and don't bounce.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "bicycle-crunch",
+              "name": "Bicycle Crunch",
+              "description": "Technique: Focus on flexing and rotating your spine; bring your left elbow to your right knee and right elbow to your left knee.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            }
+          ]
+        },
+        {
+          "id": "week-5-8-day-2",
+          "name": "Day 2 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "barbell-bench-press",
+              "name": "Barbell Bench Press",
+              "description": "Technique: Tuck your elbows at a 45-degree angle, squeeze your shoulder blades, and stay firm on the bench.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-arm-pulldown",
+              "name": "Single-Arm Pulldown",
+              "description": "Technique: Start with your non-dominant arm and match reps with your dominant arm.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-seated-shoulder-press",
+              "name": "Dumbbell Seated Shoulder Press",
+              "description": "Technique: Bring the dumbbells all the way down to your shoulders and keep your torso upright.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 7,
+              "repsInReserve": 3
+            },
+            {
+              "id": "dumbbell-row",
+              "name": "Dumbbell Row",
+              "description": "Technique: Brace onto a bench for support and pull your elbow against your side.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "assisted-dip",
+              "name": "Assisted Dip",
+              "description": "Technique: Tuck your elbows at a 45-degree angle and lean your torso forward 15 degrees.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "seated-face-pull",
+              "name": "Seated Face Pull",
+              "description": "Technique: Pull your arms back and out.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "ez-bar-curl",
+              "name": "EZ-Bar Curl",
+              "description": "Technique: Press your pinky into the bar harder than your pointer finger.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            }
+          ]
+        },
+        {
+          "id": "week-5-8-day-3",
+          "name": "Day 3 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "back-squat",
+              "name": "Back Squat",
+              "description": "Technique: Sit back and down, use a 15-degree toe flare, and drive your knees out laterally.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "barbell-hip-thrust",
+              "name": "Barbell Hip Thrust",
+              "description": "Technique: Tuck your chin and rib cage down, move only your hips, and use a pad.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "romanian-deadlift",
+              "name": "Romanian Deadlift",
+              "description": "Technique: Maintain a neutral lower back, set your hips back, and don't allow your spine to round.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "seated-leg-curl",
+              "name": "Seated Leg Curl",
+              "description": "Technique: Focus on squeezing your hamstrings to make the weight move.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "standing-calf-raise",
+              "name": "Standing Calf Raise",
+              "description": "Technique: Press all the way up to your toes, stretch your calves at the bottom, and don't bounce.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "hanging-leg-raise",
+              "name": "Hanging Leg Raise",
+              "description": "Technique: Focus on flexing your lower back; perform off a captain's chair.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "machine-seated-hip-abduction",
+              "name": "Machine Seated Hip Abduction",
+              "description": "Technique: Keep your butt in the seat and focus on squeezing your glutes to make the weight move.",
+              "sets": 3,
+              "reps": "20",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            }
+          ]
+        },
+        {
+          "id": "week-5-8-day-4",
+          "name": "Day 4 - Modified Strength Base (Weeks 5-8)",
+          "exercises": [
+            {
+              "id": "military-press",
+              "name": "Military Press",
+              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, and press up and slightly back.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "neutral-grip-pulldown",
+              "name": "Neutral-Grip Pulldown",
+              "description": "Technique: Keep your palms facing each other and pull your elbows against your sides.",
+              "sets": 3,
+              "reps": "6",
+              "restRangeSeconds": [
+                180,
+                240
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "dumbbell-incline-press",
+              "name": "Dumbbell Incline Press",
+              "description": "Technique: Keep your scapulae retracted and depressed.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "cable-seated-row",
+              "name": "Cable Seated Row",
+              "description": "Technique: Use a V-bar grip and let your scapulae protract during the eccentric.",
+              "sets": 3,
+              "reps": "8",
+              "restRangeSeconds": [
+                120,
+                180
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            },
+            {
+              "id": "cable-lateral-raise",
+              "name": "Cable Lateral Raise",
+              "description": "Technique: Lean away from the machine and keep your arms straight out to your side.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "reverse-pec-deck",
+              "name": "Reverse Pec Deck",
+              "description": "Technique: Protract your scapulae and sweep the weight out and back.",
+              "sets": 3,
+              "reps": "12",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 8,
+              "repsInReserve": 2
+            },
+            {
+              "id": "single-arm-cable-curl",
+              "name": "Single-Arm Cable Curl",
+              "description": "Technique: Face away from the cable and keep your arm behind your torso.",
+              "sets": 3,
+              "reps": "15",
+              "restRangeSeconds": [
+                60,
+                120
+              ],
+              "rpe": 9,
+              "repsInReserve": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

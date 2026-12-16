@@ -10,7 +10,7 @@
     "instructions": "Follow each week’s four workouts in order. Weeks 1-4 comprise the initial block, weeks 5-8 comprise block 2, week 9 is the deload, and week 10 contains AMRAP prescriptions. Follow the listed working sets, reps, loads or intensity targets, RPE targets, rest intervals, and notes.",
     "strengthNote": "The spreadsheet progresses weekly prescriptions, includes top sets and back-off sets during weeks 5-8, a week 9 deload, and AMRAP sets in week 10.",
     "durationWeeks": 10,
-    "deload": "Week 9",
+    "deload": null,
     "effort": "Use listed RPE targets where provided. Percentage targets are retained separately as intensity. RIR is calculated as 10 minus RPE when an RPE target is specified."
   },
   "workouts": [],
@@ -28,100 +28,84 @@
             {
               "id": "back-squat",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 220 lbs. Target intensity: 77.5% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "4",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "77.5%",
-              "load": "220 lbs"
+              ]
             },
             {
               "id": "dumbbell-incline-press-2",
               "name": "Dumbbell Incline Press",
-              "description": "Technique: ~45 degree incline, mind muscle connection with upper pecs",
+              "description": "Warmup sets: 2. Listed load: 40 lbs. Technique: ~45 degree incline, mind muscle connection with upper pecs",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 8,
-              "repsInReserve": 2,
-              "load": "40 lbs"
+              "repsInReserve": 2
             },
             {
               "id": "lying-leg-curl-3",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Listed load: 30 lbs. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 6,
-              "repsInReserve": 4,
-              "load": "30 lbs"
+              "repsInReserve": 4
             },
             {
               "id": "pronated-pulldown-4",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Listed load: 200 lbs. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "200 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "seated-hip-abduction-5",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Listed load: 10 lbs. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "10 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "supinated-ez-bar-curl-6",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
+              "description": "Warmup sets: 1. Listed load: 60 lbs. Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15/15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 9,
-              "repsInReserve": 1,
-              "load": "60 lbs"
+              "repsInReserve": 1
             },
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -139,108 +123,91 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
+              "description": "Warmup sets: 3. Listed load: 155 lbs. Target intensity: 85% of 1RM. Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "155 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-2",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Listed load: 20 lbs. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 8,
-              "repsInReserve": 2,
-              "load": "20 lbs"
+              "repsInReserve": 2
             },
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Listed load: 95 lbs. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 6,
-              "repsInReserve": 4,
-              "load": "95 lbs"
+              "repsInReserve": 4
             },
             {
               "id": "chest-supported-t-bar-row-4",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Listed load: 100 lbs. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 180
               ],
               "rpe": 6,
-              "repsInReserve": 4,
-              "load": "100 lbs"
+              "repsInReserve": 4
             },
             {
               "id": "arnold-press-5",
               "name": "Arnold Press",
-              "description": "Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
+              "description": "Warmup sets: 0. Listed load: 15 lbs. Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
                 180
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "15 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "tricep-pressdown-6",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Listed load: 20 lbs. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "20 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Listed load: 115 lbs. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 6,
-              "repsInReserve": 4,
-              "load": "115 lbs"
+              "repsInReserve": 4
             }
           ]
         },
@@ -251,99 +218,86 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Listed load: 0 lbs. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 8,
-              "repsInReserve": 2,
-              "load": "0 lbs"
+              "repsInReserve": 2
             },
             {
               "id": "humble-row-2",
               "name": "Humble Row",
-              "description": "Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
+              "description": "Warmup sets: 1. Listed load: 25 lbs. Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 8,
-              "repsInReserve": 2,
-              "load": "25 lbs"
+              "repsInReserve": 2
             },
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Listed load: 20 lbs. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 6,
-              "repsInReserve": 4,
-              "load": "20 lbs"
+              "repsInReserve": 4
             },
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Listed load: 80 lbs. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "80 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Listed load: 60 lbs. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "60 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Listed load: 25 lbs. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 9,
-              "repsInReserve": 1,
-              "load": "25 lbs"
+              "repsInReserve": 1
             },
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -361,101 +315,82 @@
             {
               "id": "deadlift",
               "name": "Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 240 lbs. Target intensity: 85% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "240 lbs"
+              ]
             },
             {
               "id": "overhead-press-2",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 80 lbs. Target intensity: 75% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "80 lbs"
+              ]
             },
             {
               "id": "leg-extension-3",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Listed load: 70 lbs. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "70 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "dumbbell-lateral-raise-4",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Listed load: 10 lbs. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "10 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "rope-face-pull-5",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Listed load: 40 lbs. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "40 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "standing-calf-raise-6",
               "name": "Standing Calf Raise",
-              "description": "Technique: Press onto your toes",
+              "description": "Warmup sets: 1. Listed load: 115 lbs. Technique: Press onto your toes",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "115 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "hanging-leg-raise-7",
               "name": "Hanging Leg Raise",
-              "description": "Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
+              "description": "Warmup sets: 1. Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -467,9 +402,8 @@
             {
               "id": "push-up-8",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -487,25 +421,19 @@
             {
               "id": "back-squat",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 220 lbs. Target intensity: 77.5% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "77.5%",
-              "load": "220 lbs"
+              ]
             },
             {
               "id": "dumbbell-incline-press-2",
               "name": "Dumbbell Incline Press",
-              "description": "Technique: ~45 degree incline, mind muscle connection with upper pecs",
+              "description": "Warmup sets: 2. Technique: ~45 degree incline, mind muscle connection with upper pecs",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -517,9 +445,8 @@
             {
               "id": "lying-leg-curl-3",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -531,9 +458,8 @@
             {
               "id": "pronated-pulldown-4",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -545,9 +471,8 @@
             {
               "id": "seated-hip-abduction-5",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -559,9 +484,8 @@
             {
               "id": "supinated-ez-bar-curl-6",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
+              "description": "Warmup sets: 1. Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15/15",
               "restRangeSeconds": [
                 60,
@@ -573,9 +497,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -593,25 +516,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
+              "description": "Warmup sets: 3. Listed load: 150 lbs. Target intensity: 80% of 1RM. Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "150 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-2",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -623,9 +540,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -637,9 +553,8 @@
             {
               "id": "chest-supported-t-bar-row-4",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -651,9 +566,8 @@
             {
               "id": "arnold-press-5",
               "name": "Arnold Press",
-              "description": "Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
+              "description": "Warmup sets: 0. Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -665,9 +579,8 @@
             {
               "id": "tricep-pressdown-6",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -679,9 +592,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -699,9 +611,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -713,9 +624,8 @@
             {
               "id": "humble-row-2",
               "name": "Humble Row",
-              "description": "Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
+              "description": "Warmup sets: 1. Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -727,9 +637,8 @@
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -741,9 +650,8 @@
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -755,9 +663,8 @@
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -769,9 +676,8 @@
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -783,9 +689,8 @@
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -803,41 +708,30 @@
             {
               "id": "reset-deadlift",
               "name": "Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "overhead-press-2",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 70 lbs. Target intensity: 65% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "65%",
-              "load": "70 lbs"
+              ]
             },
             {
               "id": "leg-extension-3",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -849,9 +743,8 @@
             {
               "id": "dumbbell-lateral-raise-4",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -863,9 +756,8 @@
             {
               "id": "rope-face-pull-5",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -877,9 +769,8 @@
             {
               "id": "standing-calf-raise-6",
               "name": "Standing Calf Raise",
-              "description": "Technique: Press onto your toes",
+              "description": "Warmup sets: 1. Technique: Press onto your toes",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -891,9 +782,8 @@
             {
               "id": "hanging-leg-raise-7",
               "name": "Hanging Leg Raise",
-              "description": "Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
+              "description": "Warmup sets: 1. Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -905,9 +795,8 @@
             {
               "id": "push-up-8",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -925,25 +814,19 @@
             {
               "id": "back-squat",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "4",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "dumbbell-incline-press-2",
               "name": "Dumbbell Incline Press",
-              "description": "Technique: ~45 degree incline, mind muscle connection with upper pecs",
+              "description": "Warmup sets: 2. Technique: ~45 degree incline, mind muscle connection with upper pecs",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -955,9 +838,8 @@
             {
               "id": "lying-leg-curl-3",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -969,9 +851,8 @@
             {
               "id": "pronated-pulldown-4",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -983,9 +864,8 @@
             {
               "id": "seated-hip-abduction-5",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -997,9 +877,8 @@
             {
               "id": "supinated-ez-bar-curl-6",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
+              "description": "Warmup sets: 1. Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15/15",
               "restRangeSeconds": [
                 60,
@@ -1011,9 +890,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -1031,100 +909,84 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
+              "description": "Warmup sets: 3. Listed load: 155 lbs. Target intensity: 85% of 1RM. Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "155 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-2",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Listed load: 20 lbs. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 9,
-              "repsInReserve": 1,
-              "load": "20 lbs"
+              "repsInReserve": 1
             },
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Listed load: 115 lbs. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
                 180
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "115 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "chest-supported-t-bar-row-4",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Listed load: 160 lbs. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 180
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "160 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "arnold-press-5",
               "name": "Arnold Press",
-              "description": "Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
+              "description": "Warmup sets: 0. Listed load: 20 lbs. Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
                 180
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "20 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "tricep-pressdown-6",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Listed load: 30 lbs. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
                 120
               ],
               "rpe": 7,
-              "repsInReserve": 3,
-              "load": "30 lbs"
+              "repsInReserve": 3
             },
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1142,9 +1004,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -1156,9 +1017,8 @@
             {
               "id": "humble-row-2",
               "name": "Humble Row",
-              "description": "Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
+              "description": "Warmup sets: 1. Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -1170,9 +1030,8 @@
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -1184,9 +1043,8 @@
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -1198,9 +1056,8 @@
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1212,9 +1069,8 @@
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -1226,9 +1082,8 @@
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1246,41 +1101,30 @@
             {
               "id": "deadlift",
               "name": "Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 250 lbs. Target intensity: 87.5% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "87.5%",
-              "load": "250 lbs"
+              ]
             },
             {
               "id": "overhead-press-2",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 80 lbs. Target intensity: 77.5% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "77.5%",
-              "load": "80 lbs"
+              ]
             },
             {
               "id": "leg-extension-3",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1292,9 +1136,8 @@
             {
               "id": "dumbbell-lateral-raise-4",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1306,9 +1149,8 @@
             {
               "id": "rope-face-pull-5",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1320,9 +1162,8 @@
             {
               "id": "standing-calf-raise-6",
               "name": "Standing Calf Raise",
-              "description": "Technique: Press onto your toes",
+              "description": "Warmup sets: 1. Technique: Press onto your toes",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1334,9 +1175,8 @@
             {
               "id": "hanging-leg-raise-7",
               "name": "Hanging Leg Raise",
-              "description": "Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
+              "description": "Warmup sets: 1. Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1348,9 +1188,8 @@
             {
               "id": "push-up-8",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -1368,25 +1207,19 @@
             {
               "id": "back-squat",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "dumbbell-incline-press-2",
               "name": "Dumbbell Incline Press",
-              "description": "Technique: ~45 degree incline, mind muscle connection with upper pecs",
+              "description": "Warmup sets: 2. Technique: ~45 degree incline, mind muscle connection with upper pecs",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -1398,9 +1231,8 @@
             {
               "id": "lying-leg-curl-3",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -1412,9 +1244,8 @@
             {
               "id": "pronated-pulldown-4",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -1426,9 +1257,8 @@
             {
               "id": "seated-hip-abduction-5",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1440,9 +1270,8 @@
             {
               "id": "supinated-ez-bar-curl-6",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
+              "description": "Warmup sets: 1. Technique: Dropset. Drop weight by ~50% on second 15 reps. 30 reps total.",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15/15",
               "restRangeSeconds": [
                 60,
@@ -1454,9 +1283,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -1474,25 +1302,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
+              "description": "Warmup sets: 3. Listed load: 150 lbs. Target intensity: 80% of 1RM. Technique: Set up a comfortable arch, 1-2 second pause on chest, explode off chest with max force",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "150 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-2",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1504,9 +1326,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -1518,9 +1339,8 @@
             {
               "id": "chest-supported-t-bar-row-4",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1532,9 +1352,8 @@
             {
               "id": "arnold-press-5",
               "name": "Arnold Press",
-              "description": "Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
+              "description": "Warmup sets: 0. Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -1546,9 +1365,8 @@
             {
               "id": "tricep-pressdown-6",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1560,9 +1378,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1580,9 +1397,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -1594,9 +1410,8 @@
             {
               "id": "humble-row-2",
               "name": "Humble Row",
-              "description": "Technique: pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
+              "description": "Warmup sets: 1. Technique: pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -1608,9 +1423,8 @@
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -1622,9 +1436,8 @@
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -1636,9 +1449,8 @@
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1650,9 +1462,8 @@
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -1664,9 +1475,8 @@
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1684,41 +1494,30 @@
             {
               "id": "reset-deadlift",
               "name": "Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "overhead-press-2",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 70 lbs. Target intensity: 67.5% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "67.5%",
-              "load": "70 lbs"
+              ]
             },
             {
               "id": "leg-extension-3",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1730,9 +1529,8 @@
             {
               "id": "dumbbell-lateral-raise-4",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1744,9 +1542,8 @@
             {
               "id": "rope-face-pull-5",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1758,9 +1555,8 @@
             {
               "id": "standing-calf-raise-6",
               "name": "Standing Calf Raise",
-              "description": "Technique: Press onto your toes",
+              "description": "Warmup sets: 1. Technique: Press onto your toes",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1772,9 +1568,8 @@
             {
               "id": "hanging-leg-raise-7",
               "name": "Hanging Leg Raise",
-              "description": "Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
+              "description": "Warmup sets: 1. Technique: Roll hips \"up\" as you squeeze lower abs, avoid swinging",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1786,9 +1581,8 @@
             {
               "id": "push-up-8",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -1814,57 +1608,41 @@
             {
               "id": "topset-back-squat",
               "name": "[Topset] Back Squat",
-              "description": "Technique: If you're feeling confident and strong, go for 5 reps. If you feel less strong, play it safe with 3-4 reps.",
+              "description": "Warmup sets: 3. Listed load: 250 lbs. Target intensity: 87.5% of 1RM. Technique: If you're feeling confident and strong, go for 5 reps. If you feel less strong, play it safe with 3-4 reps.",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "3-5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "87.5%",
-              "load": "250 lbs"
+              ]
             },
             {
               "id": "back-off-back-squat-2",
               "name": "[Back Off] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 0. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "barbell-overhead-press-3",
               "name": "Barbell Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 2. Listed load: 85 lbs. Target intensity: 80% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "85 lbs"
+              ]
             },
             {
               "id": "swiss-ball-leg-curl-4",
               "name": "Swiss Ball Leg Curl",
-              "description": "Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
+              "description": "Warmup sets: 1. Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -1876,9 +1654,8 @@
             {
               "id": "chin-up-5",
               "name": "Chin-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 1. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -1890,9 +1667,8 @@
             {
               "id": "seated-hip-abduction-6",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -1904,9 +1680,8 @@
             {
               "id": "supinated-ez-bar-curl-7",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
+              "description": "Warmup sets: 1. Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10+2",
               "restRangeSeconds": [
                 60,
@@ -1918,9 +1693,8 @@
             {
               "id": "eccentric-accentuated-standing-calf-raise-8",
               "name": "Eccentric-Accentuated Standing Calf Raise",
-              "description": "Technique: Press onto your toes. 4-second eccentric",
+              "description": "Warmup sets: 1. Technique: Press onto your toes. 4-second eccentric",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -1938,25 +1712,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 3. Listed load: 160 lbs. Target intensity: 87.5% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "87.5%",
-              "load": "160 lbs"
+              ]
             },
             {
               "id": "low-incline-dumbbell-press-2",
               "name": "Low Incline Dumbbell Press",
-              "description": "Technique: 15° bench angle. Tuck your elbows",
+              "description": "Warmup sets: 0. Technique: 15° bench angle. Tuck your elbows",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -1968,9 +1736,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -1982,9 +1749,8 @@
             {
               "id": "dumbbell-row-4",
               "name": "Dumbbell Row",
-              "description": "Technique: Pull the dumbbell to your hip",
+              "description": "Warmup sets: 1. Technique: Pull the dumbbell to your hip",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -1996,9 +1762,8 @@
             {
               "id": "cable-rope-upright-row-5",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -2010,9 +1775,8 @@
             {
               "id": "overhead-tricep-extension-6",
               "name": "Overhead Tricep Extension",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2024,9 +1788,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2044,9 +1807,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -2058,9 +1820,8 @@
             {
               "id": "banded-chest-supported-t-bar-row-2",
               "name": "Banded Chest-Supported T-Bar Row",
-              "description": "Technique: Be explosive at the bottom, drive elbows back hard!",
+              "description": "Warmup sets: 1. Technique: Be explosive at the bottom, drive elbows back hard!",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -2072,9 +1833,8 @@
             {
               "id": "single-leg-leg-press-3",
               "name": "Single-Leg Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -2086,9 +1846,8 @@
             {
               "id": "decline-bench-press-4",
               "name": "Decline Bench Press",
-              "description": "Technique: Constant tension reps, touch bar to chest",
+              "description": "Warmup sets: 2. Technique: Constant tension reps, touch bar to chest",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -2100,9 +1859,8 @@
             {
               "id": "cable-lateral-raise-5",
               "name": "Cable Lateral Raise",
-              "description": "Technique: Swing the weight \"out\", not \"up\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"up\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2114,9 +1872,8 @@
             {
               "id": "cable-single-arm-curl-6",
               "name": "Cable Single-Arm Curl",
-              "description": "Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
+              "description": "Warmup sets: 0. Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2128,9 +1885,8 @@
             {
               "id": "cable-crunch-7",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your spine. Avoid yanking with your arms",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your spine. Avoid yanking with your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2148,57 +1904,41 @@
             {
               "id": "topset-deadlift",
               "name": "[Topset] Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 255 lbs. Target intensity: 90% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "255 lbs"
+              ]
             },
             {
               "id": "back-off-reset-deadlift-2",
               "name": "[Back Off] Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 0. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "overhead-press-3",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 85 lbs. Target intensity: 80% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "8",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "85 lbs"
+              ]
             },
             {
               "id": "leg-extension-4",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2210,9 +1950,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2224,9 +1963,8 @@
             {
               "id": "reverse-pec-deck-6",
               "name": "Reverse Pec Deck",
-              "description": "Technique: Swing the weight \"out\", not \"back\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"back\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2238,9 +1976,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2252,9 +1989,8 @@
             {
               "id": "ab-wheel-rollout-8",
               "name": "Ab Wheel Rollout",
-              "description": "Technique: Squeeze your glutes, don't pull from your arms",
+              "description": "Warmup sets: 1. Technique: Squeeze your glutes, don't pull from your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "6",
               "restRangeSeconds": [
                 60,
@@ -2266,9 +2002,8 @@
             {
               "id": "push-up-9",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -2286,57 +2021,41 @@
             {
               "id": "topset-back-squat",
               "name": "[Topset] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 255 lbs. Target intensity: 90% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "255 lbs"
+              ]
             },
             {
               "id": "back-off-back-squat-2",
               "name": "[Back Off] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 0. Listed load: 240 lbs. Target intensity: 85% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "240 lbs"
+              ]
             },
             {
               "id": "barbell-overhead-press-3",
               "name": "Barbell Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 2. Listed load: 80 lbs. Target intensity: 75% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "80 lbs"
+              ]
             },
             {
               "id": "swiss-ball-leg-curl-4",
               "name": "Swiss Ball Leg Curl",
-              "description": "Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
+              "description": "Warmup sets: 1. Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -2348,9 +2067,8 @@
             {
               "id": "chin-up-5",
               "name": "Chin-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 1. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -2362,9 +2080,8 @@
             {
               "id": "seated-hip-abduction-6",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2376,9 +2093,8 @@
             {
               "id": "supinated-ez-bar-curl-7",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
+              "description": "Warmup sets: 1. Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10+2",
               "restRangeSeconds": [
                 60,
@@ -2390,9 +2106,8 @@
             {
               "id": "eccentric-accentuated-standing-calf-raise-8",
               "name": "Eccentric-Accentuated Standing Calf Raise",
-              "description": "Technique: Press onto your toes. 4-second eccentric",
+              "description": "Warmup sets: 1. Technique: Press onto your toes. 4-second eccentric",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2410,25 +2125,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 3. Listed load: 155 lbs. Target intensity: 85% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "155 lbs"
+              ]
             },
             {
               "id": "low-incline-dumbbell-press-2",
               "name": "Low Incline Dumbbell Press",
-              "description": "Technique: 15° bench angle. Tuck your elbows",
+              "description": "Warmup sets: 0. Technique: 15° bench angle. Tuck your elbows",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2440,9 +2149,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -2454,9 +2162,8 @@
             {
               "id": "dumbbell-row-4",
               "name": "Dumbbell Row",
-              "description": "Technique: Pull the dumbbell to your hip",
+              "description": "Warmup sets: 1. Technique: Pull the dumbbell to your hip",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2468,9 +2175,8 @@
             {
               "id": "cable-rope-upright-row-5",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -2482,9 +2188,8 @@
             {
               "id": "overhead-tricep-extension-6",
               "name": "Overhead Tricep Extension",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2496,9 +2201,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2516,9 +2220,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -2530,9 +2233,8 @@
             {
               "id": "banded-chest-supported-t-bar-row-2",
               "name": "Banded Chest-Supported T-Bar Row",
-              "description": "Technique: Be explosive at the bottom, drive elbows back hard!",
+              "description": "Warmup sets: 1. Technique: Be explosive at the bottom, drive elbows back hard!",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -2544,9 +2246,8 @@
             {
               "id": "single-leg-leg-press-3",
               "name": "Single-Leg Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -2558,9 +2259,8 @@
             {
               "id": "decline-bench-press-4",
               "name": "Decline Bench Press",
-              "description": "Technique: Constant tension reps, touch bar to chest",
+              "description": "Warmup sets: 2. Technique: Constant tension reps, touch bar to chest",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -2572,9 +2272,8 @@
             {
               "id": "cable-lateral-raise-5",
               "name": "Cable Lateral Raise",
-              "description": "Technique: Swing the weight \"out\", not \"up\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"up\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2586,9 +2285,8 @@
             {
               "id": "cable-single-arm-curl-6",
               "name": "Cable Single-Arm Curl",
-              "description": "Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
+              "description": "Warmup sets: 0. Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2600,9 +2298,8 @@
             {
               "id": "cable-crunch-7",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your spine. Avoid yanking with your arms",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your spine. Avoid yanking with your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2620,57 +2317,41 @@
             {
               "id": "topset-deadlift",
               "name": "[Topset] Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 240 lbs. Target intensity: 85% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "4",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "240 lbs"
+              ]
             },
             {
               "id": "back-off-reset-deadlift-2",
               "name": "[Back Off] Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 0. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "4",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "overhead-press-3",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 85 lbs. Target intensity: 82.5% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "4",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "82.5%",
-              "load": "85 lbs"
+              ]
             },
             {
               "id": "leg-extension-4",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2682,9 +2363,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2696,9 +2376,8 @@
             {
               "id": "reverse-pec-deck-6",
               "name": "Reverse Pec Deck",
-              "description": "Technique: Swing the weight \"out\", not \"back\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"back\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2710,9 +2389,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2724,9 +2402,8 @@
             {
               "id": "ab-wheel-rollout-8",
               "name": "Ab Wheel Rollout",
-              "description": "Technique: Squeeze your glutes, don't pull from your arms",
+              "description": "Warmup sets: 1. Technique: Squeeze your glutes, don't pull from your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2738,9 +2415,8 @@
             {
               "id": "push-up-9",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -2758,57 +2434,41 @@
             {
               "id": "topset-back-squat",
               "name": "[Topset] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "6-8",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "back-off-back-squat-2",
               "name": "[Back Off] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 0. Listed load: 200 lbs. Target intensity: 70% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "70%",
-              "load": "200 lbs"
+              ]
             },
             {
               "id": "barbell-overhead-press-3",
               "name": "Barbell Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 2. Listed load: 70 lbs. Target intensity: 65% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "65%",
-              "load": "70 lbs"
+              ]
             },
             {
               "id": "swiss-ball-leg-curl-4",
               "name": "Swiss Ball Leg Curl",
-              "description": "Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
+              "description": "Warmup sets: 1. Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -2820,9 +2480,8 @@
             {
               "id": "chin-up-5",
               "name": "Chin-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 1. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -2834,9 +2493,8 @@
             {
               "id": "seated-hip-abduction-6",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -2848,9 +2506,8 @@
             {
               "id": "supinated-ez-bar-curl-7",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
+              "description": "Warmup sets: 1. Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10+2",
               "restRangeSeconds": [
                 60,
@@ -2862,9 +2519,8 @@
             {
               "id": "eccentric-accentuated-standing-calf-raise-8",
               "name": "Eccentric-Accentuated Standing Calf Raise",
-              "description": "Technique: Press onto your toes. 4-second eccentric",
+              "description": "Warmup sets: 1. Technique: Press onto your toes. 4-second eccentric",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -2882,25 +2538,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 3. Listed load: 140 lbs. Target intensity: 75% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "140 lbs"
+              ]
             },
             {
               "id": "low-incline-dumbbell-press-2",
               "name": "Low Incline Dumbbell Press",
-              "description": "Technique: 15° bench angle. Tuck your elbows",
+              "description": "Warmup sets: 0. Technique: 15° bench angle. Tuck your elbows",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2912,9 +2562,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -2926,9 +2575,8 @@
             {
               "id": "dumbbell-row-4",
               "name": "Dumbbell Row",
-              "description": "Technique: Pull the dumbbell to your hip",
+              "description": "Warmup sets: 1. Technique: Pull the dumbbell to your hip",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2940,9 +2588,8 @@
             {
               "id": "cable-rope-upright-row-5",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -2954,9 +2601,8 @@
             {
               "id": "overhead-tricep-extension-6",
               "name": "Overhead Tricep Extension",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -2968,9 +2614,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -2988,9 +2633,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -3002,9 +2646,8 @@
             {
               "id": "banded-chest-supported-t-bar-row-2",
               "name": "Banded Chest-Supported T-Bar Row",
-              "description": "Technique: Be explosive at the bottom, drive elbows back hard!",
+              "description": "Warmup sets: 1. Technique: Be explosive at the bottom, drive elbows back hard!",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -3016,9 +2659,8 @@
             {
               "id": "single-leg-leg-press-3",
               "name": "Single-Leg Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -3030,9 +2672,8 @@
             {
               "id": "decline-bench-press-4",
               "name": "Decline Bench Press",
-              "description": "Technique: constant tension reps, touch bar to chest",
+              "description": "Warmup sets: 2. Technique: constant tension reps, touch bar to chest",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -3044,9 +2685,8 @@
             {
               "id": "cable-lateral-raise-5",
               "name": "Cable Lateral Raise",
-              "description": "Technique: Swing the weight \"out\", not \"up\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"up\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3058,9 +2698,8 @@
             {
               "id": "cable-single-arm-curl-6",
               "name": "Cable Single-Arm Curl",
-              "description": "Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
+              "description": "Warmup sets: 0. Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3072,9 +2711,8 @@
             {
               "id": "cable-crunch-7",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your spine. Avoid yanking with your arms",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your spine. Avoid yanking with your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3092,57 +2730,41 @@
             {
               "id": "topset-deadlift",
               "name": "[Topset] Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "back-off-reset-deadlift-2",
               "name": "[Back Off] Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 0. Listed load: 200 lbs. Target intensity: 70% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "6",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "70%",
-              "load": "200 lbs"
+              ]
             },
             {
               "id": "overhead-press-3",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 85 lbs. Target intensity: 80% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "85 lbs"
+              ]
             },
             {
               "id": "leg-extension-4",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3154,9 +2776,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3168,9 +2789,8 @@
             {
               "id": "reverse-pec-deck-6",
               "name": "Reverse Pec Deck",
-              "description": "Technique: Swing the weight \"out\", not \"back\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"back\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3182,9 +2802,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3196,9 +2815,8 @@
             {
               "id": "ab-wheel-rollout-8",
               "name": "Ab Wheel Rollout",
-              "description": "Technique: Squeeze your glutes, don't pull from your arms",
+              "description": "Warmup sets: 1. Technique: Squeeze your glutes, don't pull from your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3210,9 +2828,8 @@
             {
               "id": "push-up-9",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -3230,57 +2847,41 @@
             {
               "id": "topset-back-squat",
               "name": "[Topset] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 265 lbs. Target intensity: 92.5% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "92.5%",
-              "load": "265 lbs"
+              ]
             },
             {
               "id": "back-off-back-squat-2",
               "name": "[Back Off] Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 0. Listed load: 240 lbs. Target intensity: 85% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "2",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "240 lbs"
+              ]
             },
             {
               "id": "barbell-overhead-press-3",
               "name": "Barbell Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 2. Listed load: 85 lbs. Target intensity: 80% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "85 lbs"
+              ]
             },
             {
               "id": "swiss-ball-leg-curl-4",
               "name": "Swiss Ball Leg Curl",
-              "description": "Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
+              "description": "Warmup sets: 1. Technique: Prevent your hips from touching the ground. Dig your heels into the ball",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3292,9 +2893,8 @@
             {
               "id": "chin-up-5",
               "name": "Chin-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 1. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -3306,9 +2906,8 @@
             {
               "id": "seated-hip-abduction-6",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3320,9 +2919,8 @@
             {
               "id": "supinated-ez-bar-curl-7",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
+              "description": "Warmup sets: 1. Technique: 10 reps with good control + 2 reps with moderate cheating/momentum",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10+2",
               "restRangeSeconds": [
                 60,
@@ -3334,9 +2932,8 @@
             {
               "id": "eccentric-accentuated-standing-calf-raise-8",
               "name": "Eccentric-Accentuated Standing Calf Raise",
-              "description": "Technique: Press onto your toes. 4-second eccentric",
+              "description": "Warmup sets: 1. Technique: Press onto your toes. 4-second eccentric",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3354,25 +2951,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 3. Listed load: 165 lbs. Target intensity: 90% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "165 lbs"
+              ]
             },
             {
               "id": "low-incline-dumbbell-press-2",
               "name": "Low Incline Dumbbell Press",
-              "description": "Technique: 15° bench angle. Tuck your elbows",
+              "description": "Warmup sets: 0. Technique: 15° bench angle. Tuck your elbows",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3384,9 +2975,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-3",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
+              "description": "Warmup sets: 2. Technique: Hip thrust if glutes are priority, RDL if hamstrings are priority for you. Focus on mind muscle connection.",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -3398,9 +2988,8 @@
             {
               "id": "dumbbell-row-4",
               "name": "Dumbbell Row",
-              "description": "Technique: Pull the dumbbell to your hip",
+              "description": "Warmup sets: 1. Technique: Pull the dumbbell to your hip",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3412,9 +3001,8 @@
             {
               "id": "cable-rope-upright-row-5",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3426,9 +3014,8 @@
             {
               "id": "overhead-tricep-extension-6",
               "name": "Overhead Tricep Extension",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3440,9 +3027,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3460,9 +3046,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: 1.5x shoulder width grip, pull your chest to the bar",
+              "description": "Warmup sets: 2. Technique: 1.5x shoulder width grip, pull your chest to the bar",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -3474,9 +3059,8 @@
             {
               "id": "banded-chest-supported-t-bar-row-2",
               "name": "Banded Chest-Supported T-Bar Row",
-              "description": "Technique: Be explosive at the bottom, drive elbows back hard!",
+              "description": "Warmup sets: 1. Technique: Be explosive at the bottom, drive elbows back hard!",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -3488,9 +3072,8 @@
             {
               "id": "single-leg-leg-press-3",
               "name": "Single-Leg Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -3502,9 +3085,8 @@
             {
               "id": "decline-bench-press-4",
               "name": "Decline Bench Press",
-              "description": "Technique: Constant tension reps, touch bar to chest",
+              "description": "Warmup sets: 2. Technique: Constant tension reps, touch bar to chest",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -3516,9 +3098,8 @@
             {
               "id": "cable-lateral-raise-5",
               "name": "Cable Lateral Raise",
-              "description": "Technique: Swing the weight \"out\", not \"up\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"up\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3530,9 +3111,8 @@
             {
               "id": "cable-single-arm-curl-6",
               "name": "Cable Single-Arm Curl",
-              "description": "Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
+              "description": "Warmup sets: 0. Technique: Keep your shoulder joint hyperextended (elbow behind torso)",
               "sets": 4,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3544,9 +3124,8 @@
             {
               "id": "cable-crunch-7",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your spine. Avoid yanking with your arms",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your spine. Avoid yanking with your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3564,57 +3143,41 @@
             {
               "id": "topset-deadlift",
               "name": "[Topset] Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 270 lbs. Target intensity: 95% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "95%",
-              "load": "270 lbs"
+              ]
             },
             {
               "id": "back-off-reset-deadlift-2",
               "name": "[Back Off] Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 0. Listed load: 240 lbs. Target intensity: 85% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 1,
-              "warmupSets": 0,
               "reps": "3",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "85%",
-              "load": "240 lbs"
+              ]
             },
             {
               "id": "overhead-press-3",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 90 lbs. Target intensity: 87.5% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 5,
-              "warmupSets": 3,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "87.5%",
-              "load": "90 lbs"
+              ]
             },
             {
               "id": "leg-extension-4",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 4,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3626,9 +3189,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3640,9 +3202,8 @@
             {
               "id": "reverse-pec-deck-6",
               "name": "Reverse Pec Deck",
-              "description": "Technique: Swing the weight \"out\", not \"back\"",
+              "description": "Warmup sets: 1. Technique: Swing the weight \"out\", not \"back\"",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3654,9 +3215,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3668,9 +3228,8 @@
             {
               "id": "ab-wheel-rollout-8",
               "name": "Ab Wheel Rollout",
-              "description": "Technique: Squeeze your glutes, don't pull from your arms",
+              "description": "Warmup sets: 1. Technique: Squeeze your glutes, don't pull from your arms",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3682,9 +3241,8 @@
             {
               "id": "push-up-9",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -3710,41 +3268,30 @@
             {
               "id": "back-squat",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 3. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "4",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "barbell-bench-press-2",
               "name": "Barbell Bench Press",
-              "description": "Technique: Speed reps - press bar explosively off chest",
+              "description": "Warmup sets: 2. Listed load: 130 lbs. Target intensity: 70% of 1RM. Technique: Speed reps - press bar explosively off chest",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "4",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "70%",
-              "load": "130 lbs"
+              ]
             },
             {
               "id": "lying-leg-curl-3",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3756,9 +3303,8 @@
             {
               "id": "pronated-pulldown-4",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -3770,9 +3316,8 @@
             {
               "id": "seated-hip-abduction-5",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -3784,9 +3329,8 @@
             {
               "id": "supinated-ez-bar-curl-6",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Press your pinky into the bar harder than your pointer finger",
+              "description": "Warmup sets: 1. Technique: Dropset. Press your pinky into the bar harder than your pointer finger",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3798,9 +3342,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -3818,25 +3361,19 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 3. Listed load: 150 lbs. Target intensity: 80% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "150 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-2",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3848,25 +3385,19 @@
             {
               "id": "deadlift-3",
               "name": "Deadlift",
-              "description": "Technique: Explosive reps off the floor - should feel light and fast",
+              "description": "Warmup sets: 2. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Explosive reps off the floor - should feel light and fast",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "3",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "chest-supported-t-bar-row-4",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3878,9 +3409,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 0. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3892,9 +3422,8 @@
             {
               "id": "tricep-pressdown-6",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3906,9 +3435,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-7",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -3926,9 +3454,8 @@
             {
               "id": "wiide-grip-lat-pulldown",
               "name": "Wiide Grip Lat Pulldown",
-              "description": "Technique: Pull with your chest to the bar",
+              "description": "Warmup sets: 2. Technique: Pull with your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -3940,9 +3467,8 @@
             {
               "id": "chest-supported-t-bar-row-2",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Focus on retraction, transverse abduction",
+              "description": "Warmup sets: 1. Technique: Focus on retraction, transverse abduction",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -3954,9 +3480,8 @@
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -3968,9 +3493,8 @@
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -3982,9 +3506,8 @@
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -3996,9 +3519,8 @@
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -4010,9 +3532,8 @@
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4030,41 +3551,30 @@
             {
               "id": "deadlift",
               "name": "Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 230 lbs. Target intensity: 80% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 3,
-              "warmupSets": 3,
               "reps": "2",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "80%",
-              "load": "230 lbs"
+              ]
             },
             {
               "id": "overhead-press-2",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 80 lbs. Target intensity: 75% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "80 lbs"
+              ]
             },
             {
               "id": "leg-extension-3",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4076,9 +3586,8 @@
             {
               "id": "dumbbell-lateral-raise-4",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -4090,9 +3599,8 @@
             {
               "id": "rope-face-pull-5",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -4104,9 +3612,8 @@
             {
               "id": "standing-calf-raise-6",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -4118,9 +3625,8 @@
             {
               "id": "cable-crunch-7",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your lower back",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your lower back",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -4132,9 +3638,8 @@
             {
               "id": "push-up-8",
               "name": "Push Up",
-              "description": "Technique: Perform as many reps as you can to hit target RPE",
+              "description": "Warmup sets: 0. Technique: Perform as many reps as you can to hit target RPE",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "RPE only",
               "restRangeSeconds": [
                 60,
@@ -4160,41 +3665,30 @@
             {
               "id": "topset-back-squat",
               "name": "Topset: Back Squat",
-              "description": "Technique: As many reps as possible (AMRAP) - Always use a spotter and good technique",
+              "description": "Warmup sets: 3. Listed load: 255 lbs. Target intensity: 90% of 1RM. Technique: As many reps as possible (AMRAP) - Always use a spotter and good technique",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "AMRAP",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "255 lbs"
+              ]
             },
             {
               "id": "back-squat-2",
               "name": "Back Squat",
-              "description": "Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
+              "description": "Warmup sets: 0. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Sit back and down, 15° toe flare, drive your knees out laterally",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "6",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "dumbbell-incline-press-3",
               "name": "Dumbbell Incline Press",
-              "description": "Technique: Very light weight - avoid interference with bench AMRAP tomorrow",
+              "description": "Warmup sets: 2. Technique: Very light weight - avoid interference with bench AMRAP tomorrow",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "8",
               "restRangeSeconds": [
                 120,
@@ -4206,9 +3700,8 @@
             {
               "id": "lying-leg-curl-4",
               "name": "Lying Leg Curl",
-              "description": "Technique: Focus on squeezing your hamstrings to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your hamstrings to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -4220,9 +3713,8 @@
             {
               "id": "pronated-pulldown-5",
               "name": "Pronated Pulldown",
-              "description": "Technique: Pull your elbows down and in",
+              "description": "Warmup sets: 1. Technique: Pull your elbows down and in",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -4234,9 +3726,8 @@
             {
               "id": "seated-hip-abduction-6",
               "name": "Seated Hip Abduction",
-              "description": "Technique: Focus on driving your knees out",
+              "description": "Warmup sets: 1. Technique: Focus on driving your knees out",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -4248,9 +3739,8 @@
             {
               "id": "supinated-ez-bar-curl-7",
               "name": "Supinated Ez Bar Curl",
-              "description": "Technique: Dropset. Press your pinky into the bar harder than your pointer finger",
+              "description": "Warmup sets: 1. Technique: Dropset. Press your pinky into the bar harder than your pointer finger",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -4262,9 +3752,8 @@
             {
               "id": "standing-calf-raise-8",
               "name": "Standing Calf Raise",
-              "description": "Technique: 1-2 second pause at the bottom of each rep",
+              "description": "Warmup sets: 1. Technique: 1-2 second pause at the bottom of each rep",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -4282,41 +3771,30 @@
             {
               "id": "barbell-bench-press",
               "name": "Barbell Bench Press",
-              "description": "Technique: As many reps as possible (AMRAP) - Always use a spotter and good technique",
+              "description": "Warmup sets: 3. Listed load: 165 lbs. Target intensity: 90% of 1RM. Technique: As many reps as possible (AMRAP) - Always use a spotter and good technique",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "AMRAP",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "165 lbs"
+              ]
             },
             {
               "id": "barbell-bench-press-2",
               "name": "Barbell Bench Press",
-              "description": "Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
+              "description": "Warmup sets: 0. Listed load: 140 lbs. Target intensity: 75% of 1RM. Technique: Elbows at a 45° angle. Squeeze your shoulder blades and stay firm on the bench",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "5",
               "restRangeSeconds": [
                 120,
                 240
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "140 lbs"
+              ]
             },
             {
               "id": "low-to-high-cable-flye-3",
               "name": "Low To High Cable Flye",
-              "description": "Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
+              "description": "Warmup sets: 0. Technique: Start with your hands out to your sides and palms facing the ceiling, focus on pulling your elbows up and in while rotating your palms to face the floor",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4328,9 +3806,8 @@
             {
               "id": "barbell-hip-thrust-or-rdl-4",
               "name": "Barbell Hip Thrust Or Rdl",
-              "description": "Technique: Very light weight to avoid interference with deadlift AMRAPs on Day 4",
+              "description": "Warmup sets: 2. Technique: Very light weight to avoid interference with deadlift AMRAPs on Day 4",
               "sets": 4,
-              "warmupSets": 2,
               "reps": "12",
               "restRangeSeconds": [
                 120,
@@ -4342,9 +3819,8 @@
             {
               "id": "chest-supported-t-bar-row-5",
               "name": "Chest-Supported T-Bar Row",
-              "description": "Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
+              "description": "Warmup sets: 1. Technique: Squeeze your shoulder blades together at the top, let them round forward at the bottom",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4356,9 +3832,8 @@
             {
               "id": "arnold-press-6",
               "name": "Arnold Press",
-              "description": "Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
+              "description": "Warmup sets: 0. Technique: Start with your elbows in front of you and palms facing in. Rotate the dumbbells so that your palms face forward as you press.",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -4370,9 +3845,8 @@
             {
               "id": "tricep-pressdown-7",
               "name": "Tricep Pressdown",
-              "description": "Technique: Focus on squeezing your triceps to move the weight",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing your triceps to move the weight",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4384,9 +3858,8 @@
             {
               "id": "hex-bar-or-smith-machine-shrug-8",
               "name": "Hex Bar Or Smith Machine Shrug",
-              "description": "Technique: Shrug up and in, pull shoulders up to ears!",
+              "description": "Warmup sets: 1. Technique: Shrug up and in, pull shoulders up to ears!",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -4404,9 +3877,8 @@
             {
               "id": "weighted-pull-up",
               "name": "Weighted Pull-Up",
-              "description": "Technique: Pull with your chest to the bar",
+              "description": "Warmup sets: 2. Technique: Pull with your chest to the bar",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "6",
               "restRangeSeconds": [
                 120,
@@ -4418,9 +3890,8 @@
             {
               "id": "humble-row-2",
               "name": "Humble Row",
-              "description": "Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
+              "description": "Warmup sets: 1. Technique: Pin your lower chest against the top of an incline bench: https://www.instagram.com/p/B5ni85NBT1M/",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "10",
               "restRangeSeconds": [
                 120,
@@ -4432,9 +3903,8 @@
             {
               "id": "leg-press-3",
               "name": "Leg Press",
-              "description": "Technique: Low/medium/high foot placement, don't allow your lower back to round",
+              "description": "Warmup sets: 2. Technique: Low/medium/high foot placement, don't allow your lower back to round",
               "sets": 3,
-              "warmupSets": 2,
               "reps": "15",
               "restRangeSeconds": [
                 120,
@@ -4446,9 +3916,8 @@
             {
               "id": "cable-rope-upright-row-4",
               "name": "Cable Rope Upright Row",
-              "description": "Technique: Focus on squeezing the upper traps at the top",
+              "description": "Warmup sets: 0. Technique: Focus on squeezing the upper traps at the top",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "10",
               "restRangeSeconds": [
                 60,
@@ -4460,9 +3929,8 @@
             {
               "id": "ez-bar-skull-crusher-5",
               "name": "Ez Bar Skull Crusher",
-              "description": "Technique: Arc the bar back behind your head, keep constant tension on triceps",
+              "description": "Warmup sets: 1. Technique: Arc the bar back behind your head, keep constant tension on triceps",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4474,9 +3942,8 @@
             {
               "id": "hammer-curl-6",
               "name": "Hammer Curl",
-              "description": "Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
+              "description": "Warmup sets: 0. Technique: 3-second eccentric. Arch the dumbbell \"out\" not \"up\", focus on squeezing your forearms",
               "sets": 3,
-              "warmupSets": 0,
               "reps": "8",
               "restRangeSeconds": [
                 60,
@@ -4488,9 +3955,8 @@
             {
               "id": "bicycle-crunch-7",
               "name": "Bicycle Crunch",
-              "description": "Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
+              "description": "Warmup sets: 1. Technique: Focus on flexing and rotating your spine, bring your left elbow to right knee, right elbow to left knee",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4508,57 +3974,41 @@
             {
               "id": "deadlift",
               "name": "Deadlift",
-              "description": "Technique: As many reps as possible (AMRAP) - Always use good technique",
+              "description": "Warmup sets: 3. Listed load: 255 lbs. Target intensity: 90% of 1RM. Technique: As many reps as possible (AMRAP) - Always use good technique",
               "sets": 1,
-              "warmupSets": 3,
               "reps": "AMRAP",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "90%",
-              "load": "255 lbs"
+              ]
             },
             {
               "id": "reset-deadlift-2",
               "name": "Reset Deadlift",
-              "description": "Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
+              "description": "Warmup sets: 3. Listed load: 215 lbs. Target intensity: 75% of 1RM. Technique: Brace your lats, chest tall, hips high, pull the slack out of the bar prior to moving it off the ground",
               "sets": 2,
-              "warmupSets": 3,
               "reps": "5",
               "restRangeSeconds": [
                 180,
                 300
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75%",
-              "load": "215 lbs"
+              ]
             },
             {
               "id": "overhead-press-3",
               "name": "Overhead Press",
-              "description": "Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
+              "description": "Warmup sets: 3. Listed load: 80-85 lbs. Target intensity: 75-80% of 1RM. Technique: Squeeze your glutes to keep your torso upright, clear your head out of the way, press up and slightly back",
               "sets": 4,
-              "warmupSets": 3,
               "reps": "10",
               "restRangeSeconds": [
                 120,
                 180
-              ],
-              "rpe": null,
-              "repsInReserve": null,
-              "intensity": "75-80%",
-              "load": "80-85 lbs"
+              ]
             },
             {
               "id": "leg-extension-4",
               "name": "Leg Extension",
-              "description": "Technique: Focus on squeezing your quads to move the weight",
+              "description": "Warmup sets: 1. Technique: Focus on squeezing your quads to move the weight",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "15",
               "restRangeSeconds": [
                 60,
@@ -4570,9 +4020,8 @@
             {
               "id": "dumbbell-lateral-raise-5",
               "name": "Dumbbell Lateral Raise",
-              "description": "Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
+              "description": "Warmup sets: 1. Technique: Raise the dumbbell \"out\" not \"up\", mind muscle connection with middle fibers",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -4584,9 +4033,8 @@
             {
               "id": "rope-face-pull-6",
               "name": "Rope Face Pull",
-              "description": "Technique: Pull your elbows up and out, squeeze your shoulder blades together",
+              "description": "Warmup sets: 1. Technique: Pull your elbows up and out, squeeze your shoulder blades together",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "20",
               "restRangeSeconds": [
                 60,
@@ -4598,9 +4046,8 @@
             {
               "id": "standing-calf-raise-7",
               "name": "Standing Calf Raise",
-              "description": "Technique: Press onto your toes",
+              "description": "Warmup sets: 1. Technique: Press onto your toes",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -4612,9 +4059,8 @@
             {
               "id": "cable-crunch-8",
               "name": "Cable Crunch",
-              "description": "Technique: Focus on flexing your lower back",
+              "description": "Warmup sets: 1. Technique: Focus on flexing your lower back",
               "sets": 3,
-              "warmupSets": 1,
               "reps": "12",
               "restRangeSeconds": [
                 60,
@@ -4626,9 +4072,8 @@
             {
               "id": "push-up-9",
               "name": "Push Up",
-              "description": "Technique: Squeeze your pecs",
+              "description": "Warmup sets: 0. Technique: Squeeze your pecs",
               "sets": 2,
-              "warmupSets": 0,
               "reps": "AMRAP",
               "restRangeSeconds": [
                 60,
